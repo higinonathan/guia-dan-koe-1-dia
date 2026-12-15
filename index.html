@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f3ef" />
+  <title>Como Consertar Sua Vida Inteira em 1 Dia · Dan Koe</title>
+  <script>
+    try {
+      const t = localStorage.getItem('guia-dan-koe-1-dia-theme');
+      if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t;
+    } catch {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #141824;
+      --ink-soft: #2B3245;
+      --muted: #5A647A;
+      --paper: #FFFFFF;
+      --alabaster: #F8F5EF;
+      --alabaster-deep: #EFE9DD;
+      --gold: #D48936;
+      --gold-soft: #FDF5EB;
+      --terracotta: #C25E3E;
+      --terracotta-soft: #FCF2EE;
+      --sage: #3F6E5A;
+      --sage-soft: #EEF6F2;
+      --border: #E5DFD3;
+    }
+
+    @page {
+      size: A4;
+      margin: 20mm 18mm 20mm 18mm;
+      @top-left {
+        content: "COMO CONSERTAR SUA VIDA INTEIRA EM 1 DIA";
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 7.5pt;
+        letter-spacing: 0.08em;
+        color: #8C94A6;
+      }
+      @top-right {
+        content: "DAN KOE";
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 7.5pt;
+        letter-spacing: 0.08em;
+        color: #8C94A6;
+      }
+      @bottom-center {
+        content: counter(page);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 8.5pt;
+        color: #5A647A;
+      }
+    }
+
+    @page :first {
+      margin: 0;
+      @top-left { content: none; }
+      @top-right { content: none; }
+      @bottom-center { content: none; }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 10.2pt;
+      line-height: 1.66;
+      color: var(--ink-soft);
+      background: var(--paper);
+    }
+
+    /* ==================== COVER PAGE ==================== */
+    .cover {
+      width: 210mm;
+      height: 296mm;
+      background: var(--ink);
+      color: #F8F5EF;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 18mm 20mm 16mm 20mm;
+      page-break-after: always;
+      overflow: hidden;
+    }
+
+    .cover-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(248, 245, 239, 0.16);
+      padding-bottom: 10px;
+      z-index: 2;
+    }
+
+    .cover-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5pt;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .cover-year {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5pt;
+      letter-spacing: 0.12em;
+      color: rgba(248, 245, 239, 0.65);
+    }
+
+    .cover-hero {
+      z-index: 2;
+      margin-top: 10mm;
+    }
+
+    .cover-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 38pt;
+      line-height: 1.08;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin: 0 0 14px 0;
+      letter-spacing: -0.01em;
+    }
+
+    .cover-title span {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .cover-subtitle {
+      font-size: 12pt;
+      line-height: 1.55;
+      color: rgba(248, 245, 239, 0.8);
+      max-width: 155mm;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .cover-art-frame {
+      margin: 8mm 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 137, 54, 0.35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      height: 124mm;
+      background: #1C2233;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cover-art-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-top: 1px solid rgba(248, 245, 239, 0.16);
+      padding-top: 12px;
+      z-index: 2;
+    }
+
+    .cover-author {
+      font-size: 10.5pt;
+      font-weight: 600;
+      color: #FFFFFF;
+    }
+
+    .cover-author small {
+      display: block;
+      font-size: 8.5pt;
+      font-weight: 400;
+      color: rgba(248, 245, 239, 0.65);
+      margin-top: 2px;
+    }
+
+    .cover-pills {
+      display: flex;
+      gap: 6px;
+    }
+
+    .cover-pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.5pt;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(212, 137, 54, 0.45);
+      color: var(--gold);
+      background: rgba(212, 137, 54, 0.08);
+    }
+
+    /* ==================== TYPOGRAPHY & HEADINGS ==================== */
+    h1, h2, h3, h4 {
+      color: var(--ink);
+      margin-top: 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 10.5px 0;
+      text-align: left;
+    }
+
+    .chapter-header {
+      margin-top: 6px;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .chapter-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5pt;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .chapter-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20pt;
+      line-height: 1.2;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .section-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* ==================== TOC & INTRO ==================== */
+    .toc-box {
+      background: var(--alabaster);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+      break-inside: avoid;
+    }
+
+    .toc-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.5pt;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 16px;
+    }
+
+    .toc-item {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 9pt;
+      line-height: 1.38;
+      color: var(--ink);
+    }
+
+    .toc-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8pt;
+      font-weight: 600;
+      color: var(--gold);
+      min-width: 24px;
+    }
+
+    /* ==================== QUOTES & CALLOUTS ==================== */
+    blockquote.epigraph {
+      margin: 0 0 16px 0;
+      padding: 13px 16px;
+      background: var(--alabaster);
+      border-left: 3.5px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      break-inside: avoid;
+    }
+
+    blockquote.epigraph p {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 10.8pt;
+      line-height: 1.55;
+      color: var(--ink);
+      margin: 0 0 6px 0;
+    }
+
+    blockquote.epigraph cite {
+      font-family: 'JetBrains Mono', monospace;
+      font-style: normal;
+      font-size: 8pt;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .pull-quote {
+      margin: 15px 0;
+      padding: 14px 18px;
+      background: var(--ink);
+      color: #F8F5EF;
+      border-radius: 8px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 12pt;
+      line-height: 1.48;
+      font-weight: 600;
+      text-align: center;
+      break-inside: avoid;
+    }
+
+    .pull-quote span {
+      color: var(--gold);
+    }
+
+    .callout {
+      margin: 14px 0;
+      padding: 13px 15px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+      break-inside: avoid;
+    }
+
+    .callout.gold {
+      background: var(--gold-soft);
+      border-color: #EED4B4;
+    }
+
+    .callout.terracotta {
+      background: var(--terracotta-soft);
+      border-color: #EBC8BC;
+    }
+
+    .callout.sage {
+      background: var(--sage-soft);
+      border-color: #C3DCD0;
+    }
+
+    .callout-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.8pt;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .callout.gold .callout-label { color: #A8641C; }
+    .callout.terracotta .callout-label { color: var(--terracotta); }
+    .callout.sage .callout-label { color: var(--sage); }
+
+    /* ==================== TWO-COLUMN COMPARISON ==================== */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 14px 0;
+      break-inside: avoid;
+    }
+
+    .compare-card {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+    }
+
+    .compare-card.primary {
+      background: var(--ink);
+      color: #F8F5EF;
+      border-color: var(--ink);
+    }
+
+    .compare-card h4 {
+      font-size: 9.5pt;
+      margin: 0 0 6px 0;
+      font-weight: 700;
+    }
+
+    .compare-card.primary h4 {
+      color: var(--gold);
+    }
+
+    .compare-card p {
+      font-size: 9pt;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    /* ==================== EDITORIAL IMAGES ==================== */
+    .editorial-figure {
+      margin: 14px 0 16px 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+      break-inside: avoid;
+    }
+
+    .editorial-figure img {
+      width: 100%;
+      height: 62mm;
+      object-fit: cover;
+      display: block;
+    }
+
+    .editorial-figure figcaption {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.5pt;
+      color: var(--muted);
+      padding: 7px 12px;
+      background: var(--alabaster);
+      border-top: 1px solid var(--border);
+      letter-spacing: 0.03em;
+    }
+
+    /* ==================== DIAGRAMS & LISTS ==================== */
+    .diagram-box {
+      margin: 14px 0;
+      padding: 14px;
+      background: var(--alabaster);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      break-inside: avoid;
+    }
+
+    .diagram-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8pt;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    /* 9 Stages Ego Ladder */
+    .stages-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin: 12px 0;
+    }
+
+    .stage-row {
+      display: grid;
+      grid-template-columns: 30px 128px 1fr;
+      gap: 10px;
+      align-items: start;
+      padding: 8px 10px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      font-size: 9pt;
+      line-height: 1.45;
+      break-inside: avoid;
+    }
+
+    .stage-row.highlight {
+      background: var(--alabaster);
+      border-left: 3.5px solid var(--gold);
+    }
+
+    .stage-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stage-name {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* Formula Strip */
+    .formula-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+      break-inside: avoid;
+    }
+
+    .formula-pill {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 9pt;
+      font-weight: 600;
+      text-align: center;
+      flex: 1;
+    }
+
+    .formula-pill.accent {
+      background: var(--gold);
+      color: var(--ink);
+      border-color: var(--gold);
+    }
+
+    .formula-op {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 12pt;
+    }
+
+    /* 3 Phases Flow */
+    .phases-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 10px;
+      margin: 14px 0;
+      break-inside: avoid;
+    }
+
+    .phase-card {
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+    }
+
+    .phase-card .phase-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.5pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .phase-card h4 {
+      font-size: 10pt;
+      margin: 0 0 4px 0;
+    }
+
+    .phase-card p {
+      font-size: 8.6pt;
+      line-height: 1.45;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    /* ==================== PROTOCOL WORKBOOK ==================== */
+    .part-banner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: var(--ink);
+      color: #FFFFFF;
+      padding: 11px 15px;
+      border-radius: 8px;
+      margin: 18px 0 12px 0;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .part-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      background: var(--gold);
+      color: var(--ink);
+      padding: 4px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .part-banner h3 {
+      color: #FFFFFF;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13pt;
+      margin: 0;
+      line-height: 1.25;
+    }
+
+    .q-group-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.2pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin: 14px 0 8px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid var(--border);
+      break-after: avoid;
+    }
+
+    .q-group-title.terracotta { color: var(--terracotta); border-color: #EBC8BC; }
+    .q-group-title.sage { color: var(--sage); border-color: #C3DCD0; }
+    .q-group-title.gold { color: #A8641C; border-color: #EED4B4; }
+
+    .question-card {
+      padding: 9px 12px;
+      margin-bottom: 8px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      break-inside: avoid;
+    }
+
+    .question-card.anti {
+      border-left: 3px solid var(--terracotta);
+      background: #FFFCFB;
+    }
+
+    .question-card.vision {
+      border-left: 3px solid var(--sage);
+      background: #FAFDFA;
+    }
+
+    .question-card.synth {
+      border-left: 3px solid var(--gold);
+      background: #FFFDF9;
+    }
+
+    .q-text {
+      font-size: 9.4pt;
+      line-height: 1.5;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .q-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 700;
+      color: var(--gold);
+      margin-right: 5px;
+    }
+
+    .question-card.anti .q-num { color: var(--terracotta); }
+    .question-card.vision .q-num { color: var(--sage); }
+
+    .write-line {
+      height: 16px;
+      border-bottom: 1px dashed #D5CFC2;
+      margin-top: 4px;
+    }
+
+    /* Alarm Schedule */
+    .alarm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin: 12px 0;
+    }
+
+    .alarm-card {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 10px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+      break-inside: avoid;
+    }
+
+    .alarm-time {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 8.8pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: var(--ink);
+      padding: 4px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .alarm-q {
+      font-size: 8.8pt;
+      line-height: 1.45;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    /* ==================== VIDEO GAME SECTION ==================== */
+    .game-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 12px 0;
+    }
+
+    .game-card {
+      padding: 11px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--alabaster);
+      break-inside: avoid;
+    }
+
+    .game-role {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.4pt;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 3px;
+    }
+
+    .game-card h4 {
+      font-size: 10pt;
+      margin: 0 0 4px 0;
+      color: var(--ink);
+    }
+
+    .game-card p {
+      font-size: 8.7pt;
+      line-height: 1.45;
+      margin: 0;
+      color: var(--ink-soft);
+    }
+
+    /* ==================== FINAL 1-PAGE WORKSHEET ==================== */
+    .worksheet-box {
+      border: 1.5px solid var(--ink);
+      border-radius: 10px;
+      padding: 14px 16px;
+      background: #FFFFFF;
+    }
+
+    .ws-field {
+      margin-bottom: 12px;
+      padding: 10px 12px;
+      border-radius: 7px;
+      background: var(--alabaster);
+      border: 1px solid var(--border);
+      break-inside: avoid;
+    }
+
+    .ws-field-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+    }
+
+    .ws-field-title {
+      font-weight: 700;
+      font-size: 9.5pt;
+      color: var(--ink);
+    }
+
+    .ws-field-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 7.5pt;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .ws-lines {
+      height: 22px;
+      border-bottom: 1px dashed #C8C1B4;
+    }
+
+    ul.clean-list {
+      margin: 6px 0 12px 0;
+      padding-left: 18px;
+    }
+
+    ul.clean-list li {
+      margin-bottom: 5px;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px 14px;
+      margin: 10px 0 14px 0;
+      padding: 12px 14px;
+      background: var(--alabaster);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      break-inside: avoid;
+    }
+
+    .check-item {
+      font-size: 9pt;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .check-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .signature {
+      margin-top: 14px;
+      text-align: right;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 12pt;
+      color: var(--ink);
+    }
+
+    /* ==================== WEB RESPONSIVE + CLARO/ESCURO ==================== */
+    [data-theme="dark"] {
+      --ink: #F5F3EF;
+      --ink-soft: #D4CFC5;
+      --muted: #9E968D;
+      --paper: #1C1A17;
+      --alabaster: #23201C;
+      --alabaster-deep: #2A2621;
+      --gold: #E0A458;
+      --gold-soft: rgba(224, 164, 88, 0.12);
+      --terracotta: #E06C44;
+      --terracotta-soft: rgba(224, 108, 68, 0.13);
+      --sage: #69B38D;
+      --sage-soft: rgba(105, 179, 141, 0.12);
+      --border: #34302A;
+      color-scheme: dark;
+    }
+
+    @media screen {
+      body {
+        background: #F5F3EF;
+        font-size: 15.5px;
+        line-height: 1.7;
+        padding-bottom: 56px;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+
+      [data-theme="dark"] body {
+        background: #141311;
+      }
+
+      .scroll-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 2.5px;
+        background: #B84A27;
+        transform: scaleX(0);
+        transform-origin: left;
+        z-index: 100;
+        pointer-events: none;
+      }
+
+      [data-theme="dark"] .scroll-progress {
+        background: #E06C44;
+      }
+
+      .web-topbar {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: var(--paper);
+        border-bottom: 1px solid var(--border);
+        padding: 10px 20px;
+      }
+
+      .web-topbar-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .web-brand {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 700;
+        font-size: 0.98rem;
+        color: var(--ink);
+        text-decoration: none;
+      }
+
+      .web-actions {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .web-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        border: 1px solid var(--border);
+        background: var(--alabaster);
+        color: var(--ink);
+        text-decoration: none;
+        cursor: pointer;
+        transition: background 0.15s, border-color 0.15s;
+      }
+
+      .web-btn:hover {
+        border-color: var(--terracotta);
+      }
+
+      .web-btn-primary {
+        background: #B84A27;
+        border-color: #B84A27;
+        color: #FFFFFF;
+      }
+
+      .web-btn-primary:hover {
+        background: #9D3D1F;
+        border-color: #9D3D1F;
+      }
+
+      .cover {
+        width: min(900px, calc(100% - 32px));
+        height: auto;
+        min-height: 0;
+        margin: 28px auto 24px auto;
+        border-radius: 16px;
+        padding: 36px 40px 32px 40px;
+        background: #171614;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 18px 44px rgba(23, 22, 20, 0.14);
+      }
+
+      .cover-hero {
+        margin-top: 22px;
+      }
+
+      .cover-title {
+        font-size: clamp(2rem, 4.4vw, 3.1rem);
+      }
+
+      .cover-subtitle {
+        font-size: 1rem;
+        max-width: 68ch;
+      }
+
+      .cover-art-frame {
+        height: auto;
+        max-height: 430px;
+        margin: 24px 0;
+      }
+
+      .cover-art-frame img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+      }
+
+      body > section:not(.cover) {
+        width: min(900px, calc(100% - 32px));
+        margin: 0 auto 24px auto;
+        background: var(--paper);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 34px 40px;
+        box-shadow: 0 10px 28px rgba(23, 22, 20, 0.055);
+      }
+
+      [data-theme="dark"] .cover {
+        border-color: #34302A;
+      }
+
+      [data-theme="dark"] .dark-quote,
+      [data-theme="dark"] .protocol-banner,
+      [data-theme="dark"] .worksheet-header {
+        background: #0E0D0B;
+        color: #F5F3EF;
+        border: 1px solid #34302A;
+      }
+
+      @media (max-width: 640px) {
+        .cover,
+        body > section:not(.cover) {
+          width: calc(100% - 20px);
+          padding: 22px 18px;
+        }
+        .toc-grid,
+        .check-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    }
+
+    @media print {
+      .web-topbar,
+      .scroll-progress {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <header class="web-topbar">
+    <div class="web-topbar-inner">
+      <a class="web-brand" href="#">Como Consertar Sua Vida em 1 Dia · Dan Koe</a>
+      <div class="web-actions">
+        <button type="button" class="web-btn" id="btn-theme">Escuro</button>
+        <a class="web-btn web-btn-primary" href="Como_Consertar_Sua_Vida_Em_1_Dia_Dan_Koe.pdf" target="_blank" rel="noopener">Baixar PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== CAPA ==================== -->
+  <section class="cover">
+    <div class="cover-top">
+      <span class="cover-tag">Guia Completo &amp; Protocolo Prático</span>
+      <span class="cover-year">EDIÇÃO EM PORTUGUÊS • 2026</span>
+    </div>
+
+    <div class="cover-hero">
+      <h1 class="cover-title">Como Consertar Sua Vida Inteira <span>em 1 Dia</span></h1>
+      <p class="cover-subtitle">
+        Sete ideias sobre mudança de comportamento, psicologia da identidade, cibernética e produtividade — seguidas de um protocolo prático de um dia para quebrar o piloto automático e entrar em uma temporada de progresso intenso.
+      </p>
+    </div>
+
+    <div class="cover-art-frame">
+      <img src="assets/cover_art.jpg" alt="Ilustração editorial de capa — transição para uma nova vida" />
+    </div>
+
+    <div class="cover-footer">
+      <div class="cover-author">
+        Dan Koe (@thedankoe)
+        <small>Publicado originalmente em 12 de janeiro de 2026 • Tradução integral ilustrada</small>
+      </div>
+      <div class="cover-pills">
+        <span class="cover-pill">7 IDEIAS</span>
+        <span class="cover-pill">PROTOCOLO 1 DIA</span>
+        <span class="cover-pill">MAPA DO JOGO</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ÍNDICE & INTRODUÇÃO ==================== -->
+  <section>
+    <div class="toc-box">
+      <div class="toc-title">Mapa do Guia</div>
+      <div class="toc-grid">
+        <div class="toc-item"><span class="toc-num">I</span><span>Identidade antes de ação</span></div>
+        <div class="toc-item"><span class="toc-num">V</span><span>Inteligência &amp; Cibernética</span></div>
+        <div class="toc-item"><span class="toc-num">II</span><span>Metas inconscientes</span></div>
+        <div class="toc-item"><span class="toc-num">VI</span><span>O Protocolo de 1 Dia (Manhã, Dia e Noite)</span></div>
+        <div class="toc-item"><span class="toc-num">III</span><span>A anatomia da identidade</span></div>
+        <div class="toc-item"><span class="toc-num">VII</span><span>Transforme sua vida em um videogame</span></div>
+        <div class="toc-item"><span class="toc-num">IV</span><span>Os 9 níveis de consciência</span></div>
+        <div class="toc-item"><span class="toc-num">★</span><span>Folha Prática: Seu Mapa do Jogo</span></div>
+      </div>
+    </div>
+
+    <div class="chapter-header">
+      <span class="chapter-num">Introdução</span>
+      <h2 class="chapter-title">Por que resoluções de Ano Novo falham</h2>
+    </div>
+
+    <p>Se você é parecido comigo, acha que resoluções de Ano Novo são idiotas.</p>
+    <p>Porque a maioria das pessoas tenta mudar de vida do jeito completamente errado. Elas criam essas resoluções porque todo mundo faz o mesmo — criamos um significado superficial a partir de jogos de status —, mas essas promessas não atendem aos requisitos da mudança verdadeira, que vai muito mais fundo do que convencer a si mesmo de que você será mais disciplinado ou produtivo este ano.</p>
+    <p>Se você é uma dessas pessoas, não estou aqui para diminuir você (tendo a ser um pouco duro na minha escrita). Eu mesmo desisti de 10 vezes mais metas do que alcancei. Acho que isso deveria ser o normal para a maioria das pessoas. Mas o fato de que as pessoas tentam mudar de vida e falham miseravelmente quase todas as vezes continua sendo verdade.</p>
+    <p>No entanto, por mais que eu ache resoluções de Ano Novo idiotas, é sempre sábio refletir sobre a vida que você odeia para poder se lançar em direção a algo muito melhor, como vamos discutir.</p>
+    <p>Portanto, quer você queira começar um negócio, transformar seu corpo ou assumir o risco em direção a uma vida mais significativa sem desistir depois de 2 semanas, quero compartilhar <strong>7 ideias que você provavelmente nunca ouviu antes</strong> sobre mudança de comportamento, psicologia e produtividade para que você faça exatamente isso.</p>
+
+    <div class="callout gold">
+      <span class="callout-label">Como usar este guia</span>
+      <p style="margin:0;">Este guia é abrangente. Não é daqueles textos que você lê correndo e esquece. Salve este material, faça anotações e separe tempo para pensar. O protocolo no final — criado para escavar profundamente a sua psique e descobrir o que você realmente quer na vida — leva cerca de <strong>um dia inteiro</strong> para ser concluído, com efeitos que duram muito mais do que isso.</p>
+    </div>
+
+    <!-- ==================== CAPÍTULO I ==================== -->
+    <div class="chapter-header" style="margin-top: 22px;">
+      <span class="chapter-num">Ideia I</span>
+      <h2 class="chapter-title">Você não está onde quer estar porque não é a pessoa que estaria lá</h2>
+    </div>
+
+    <p>Quando se trata de definir grandes metas, as pessoas tendem a focar em apenas um dos dois requisitos para o sucesso:</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <h4>1. Mudar suas ações (2ª ordem — menos importante)</h4>
+        <p>Tentar forçar progresso em direção à meta por meio de disciplina temporária e força de vontade, mantendo a mesma base antiga.</p>
+      </div>
+      <div class="compare-card primary">
+        <h4>2. Mudar quem você é (1ª ordem — mais importante)</h4>
+        <p>Transformar a própria identidade para que o comportamento certo aconteça naturalmente, sem luta interna constante.</p>
+      </div>
+    </div>
+
+    <p>A maioria das pessoas define uma meta superficial, se empolga para manter a disciplina nas primeiras semanas e depois volta aos velhos hábitos sem muito esforço — porque estava tentando construir uma grande vida sobre uma fundação podre.</p>
+    <p>Se isso não faz sentido, vamos a um exemplo. Pense em alguém bem-sucedido: um fisiculturista com um físico impressionante, um fundador/CEO que vale centenas de milhões, ou alguém carismático que conversa com qualquer grupo sem um pingo de ansiedade.</p>
+    <p>Você acha que o fisiculturista precisa “se esforçar no limite” para comer de forma saudável? Que o CEO precisa se disciplinar para aparecer e liderar a equipe? Na superfície pode parecer isso, mas a verdade é que eles não conseguem se imaginar vivendo de outro jeito. O fisiculturista é que teria de se forçar para comer mal. O CEO teria de se forçar para ficar na cama depois do despertador, e odiaria cada segundo disso.</p>
+    <p>Para algumas pessoas, meu próprio estilo de vida parece extremo e disciplinado. Para mim, é natural — eu simplesmente gosto de viver assim. Quando minha mãe diz que eu deveria tirar uma folga, sair e me divertir, eu me seguro para não responder: <em>“Se eu não estivesse me divertindo, por que estaria fazendo o que faço?”</em></p>
+
+    <div class="pull-quote">
+      “Se você quer um resultado específico na vida, precisa ter o <span>estilo de vida que cria esse resultado</span> muito antes de alcançá-lo.”
+    </div>
+
+    <p>Se alguém diz que quer perder 15 quilos, muitas vezes eu não acredito. Não porque ache que a pessoa seja incapaz, mas porque já ouvi demais essa mesma pessoa dizer: <em>“Mal posso esperar para terminar de emagrecer e poder voltar a aproveitar a vida.”</em> Se você não adotar para sempre o estilo de vida que fez você perder peso — e encontrar um motivo com uma força gravitacional maior do que a que prende você aos velhos hábitos —, você voltará direto para a estaca zero e terá desperdiçado o único recurso que nunca volta: o tempo.</p>
+    <p>Quando você realmente muda a si mesmo, todos os hábitos que não movem o ponteiro na direção da sua meta passam a causar repulsa, porque você adquire uma consciência profunda do tipo de vida que essas ações acumulam. Você aceita seus padrões atuais porque não tem plena consciência do que eles são nem de onde eles levam.</p>
+  </section>
+
+  <!-- ==================== CAPÍTULO II ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Ideia II</span>
+      <h2 class="chapter-title">Você não está onde quer estar porque você não quer estar lá</h2>
+    </div>
+
+    <blockquote class="epigraph">
+      <p>“Confie apenas no movimento. A vida acontece no nível dos eventos, não das palavras. Confie no movimento.”</p>
+      <cite>— Alfred Adler</cite>
+    </blockquote>
+
+    <p>Se você quer mudar quem você é, precisa entender como a mente funciona para poder começar a reprogramá-la.</p>
+    <p>O primeiro passo para entender a mente é compreender que <strong>todo comportamento é orientado a objetivos</strong>. É teleológico. Pensando bem, isso parece óbvio, mas quando aprofundamos, a maioria das pessoas não quer ouvir.</p>
+    <p>Você dá um passo à frente porque quer chegar a certo lugar. Coça o nariz porque quer fazer a coceira sumir. Esses casos são claros, mas na maior parte do tempo seus objetivos são inconscientes. Você talvez não perceba que, quando se senta no sofá no meio do dia, está tentando queimar tempo antes da próxima responsabilidade.</p>
+    <p>Em um nível ainda mais inconsciente e complexo, você persegue objetivos que prejudicam você, mas justifica suas ações de um jeito socialmente aceitável que não faça você parecer um fracassado.</p>
+
+    <div class="compare-grid">
+      <div class="compare-card">
+        <span class="callout-label" style="color: var(--terracotta);">O que você diz (Desculpa)</span>
+        <p><strong>“Eu procrastino porque me falta disciplina.”</strong><br/><br/>
+        <strong>“Fico no emprego sem futuro porque não tenho coragem de arriscar.”</strong></p>
+      </div>
+      <div class="compare-card" style="background: var(--gold-soft); border-color: #EED4B4;">
+        <span class="callout-label" style="color: #A8641C;">Seu objetivo inconsciente real</span>
+        <p><strong>Proteger-se do julgamento</strong> que vem ao terminar e expor o seu trabalho ao mundo.<br/><br/>
+        <strong>Segurança, previsibilidade e uma desculpa</strong> para não parecer fracassado diante de quem vê um emprego comum como sucesso.</p>
+      </div>
+    </div>
+
+    <p>A lição aqui é que <strong>mudança real exige mudar seus objetivos</strong>.</p>
+    <p>Não falo de definir uma meta superficial, porque o próprio ato de fazer isso muitas vezes serve a um objetivo inconsciente que prejudica você. Falo de mudar o seu ponto de vista. Porque é isso que um objetivo é: uma projeção no futuro que atua como uma <strong>lente de percepção</strong>, permitindo que você note informações, ideias e recursos que ajudam a alcançar esse objetivo.</p>
+
+    <!-- ==================== CAPÍTULO III ==================== -->
+    <div class="chapter-header" style="margin-top: 22px;">
+      <span class="chapter-num">Ideia III</span>
+      <h2 class="chapter-title">Você não está onde quer estar porque tem medo de estar lá</h2>
+    </div>
+
+    <blockquote class="epigraph">
+      <p>“O mais importante a lembrar é que não importa nem um pouco como você obteve a ideia ou de onde ela veio. Você pode nunca ter conhecido um hipnotizador profissional. Mas se aceitou uma ideia — de si mesmo, professores, pais, amigos ou anúncios — e está firmemente convencido de que ela é verdadeira, ela tem o mesmo poder sobre você que as palavras de um hipnotizador sobre o hipnotizado.”</p>
+      <cite>— Maxwell Maltz</cite>
+    </blockquote>
+
+    <p>É assim que você se tornou quem é hoje e como se tornará quem será amanhã. Esta é a <strong>anatomia da identidade</strong>:</p>
+
+    <!-- SVG Diagram: Anatomy of Identity -->
+    <div class="diagram-box">
+      <div class="diagram-title">A Anatomia da Identidade — O Ciclo de 8 Passos</div>
+      <svg viewBox="0 0 680 235" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <defs>
+          <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A647A" />
+          </marker>
+          <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#C25E3E" />
+          </marker>
+        </defs>
+        <!-- Top row: 1 -> 2 -> 3 -> 4 -->
+        <rect x="8" y="14" width="146" height="58" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="20" y="32" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">01. OBJETIVO</text>
+        <text x="20" y="48" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Você deseja alcançar</text>
+        <text x="20" y="61" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">uma meta específica.</text>
+
+        <line x1="154" y1="43" x2="176" y2="43" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <rect x="180" y="14" width="146" height="58" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="192" y="32" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">02. PERCEPÇÃO</text>
+        <text x="192" y="48" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Você enxerga a realidade</text>
+        <text x="192" y="61" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">pela lente dessa meta.</text>
+
+        <line x1="326" y1="43" x2="348" y2="43" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <rect x="352" y="14" width="146" height="58" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="364" y="32" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">03. APRENDIZADO</text>
+        <text x="364" y="48" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Só nota ideias e sinais</text>
+        <text x="364" y="61" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">úteis para essa meta.</text>
+
+        <line x1="498" y1="43" x2="520" y2="43" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <rect x="524" y="14" width="148" height="58" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="536" y="32" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">04. AÇÃO &amp; FEEDBACK</text>
+        <text x="536" y="48" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Age na direção da meta</text>
+        <text x="536" y="61" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">e recebe retorno.</text>
+
+        <!-- Down arrow 4 -> 5 -->
+        <line x1="598" y1="72" x2="598" y2="112" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <!-- Bottom row: 8 <- 7 <- [BREAK] <- 6 <- 5 -->
+        <rect x="524" y="116" width="148" height="62" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="536" y="134" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">05. CONDICIONAMENTO</text>
+        <text x="536" y="150" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Repete o comportamento</text>
+        <text x="536" y="163" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">até virar automático.</text>
+
+        <line x1="524" y1="147" x2="502" y2="147" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <rect x="352" y="116" width="146" height="62" rx="8" fill="#FFFFFF" stroke="#C25E3E" stroke-width="1.8"/>
+        <text x="364" y="134" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#C25E3E">06. IDENTIDADE</text>
+        <text x="364" y="150" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Vira quem você acha que</text>
+        <text x="364" y="163" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">é (“Sou o tipo que...”).</text>
+
+        <!-- Break marker between 6 and 7 -->
+        <line x1="352" y1="147" x2="330" y2="147" stroke="#C25E3E" stroke-width="2" stroke-dasharray="3,2" marker-end="url(#arrowRed)"/>
+        <rect x="278" y="190" width="124" height="26" rx="13" fill="#C25E3E"/>
+        <text x="340" y="207" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.2" font-weight="700" fill="#FFFFFF">QUEBRE O CICLO AQUI</text>
+        <line x1="340" y1="190" x2="340" y2="155" stroke="#C25E3E" stroke-width="1.5"/>
+
+        <rect x="180" y="116" width="146" height="62" rx="8" fill="#FFFFFF" stroke="#C25E3E" stroke-width="1.8"/>
+        <text x="192" y="134" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#C25E3E">07. AUTODEFESA</text>
+        <text x="192" y="150" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">Defende a identidade para</text>
+        <text x="192" y="163" font-family="Inter, sans-serif" font-size="9.5" fill="#141824">manter coerência mental.</text>
+
+        <line x1="180" y1="147" x2="158" y2="147" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+        <rect x="8" y="116" width="146" height="62" rx="8" fill="#141824" stroke="#141824" stroke-width="1.5"/>
+        <text x="20" y="134" font-family="JetBrains Mono, monospace" font-size="9" font-weight="700" fill="#D48936">08. REINÍCIO DO CICLO</text>
+        <text x="20" y="150" font-family="Inter, sans-serif" font-size="9.5" fill="#F8F5EF">A identidade molda novas</text>
+        <text x="20" y="163" font-family="Inter, sans-serif" font-size="9.5" fill="#F8F5EF">metas e repete o padrão.</text>
+
+        <!-- Up arrow 8 -> 1 -->
+        <line x1="81" y1="116" x2="81" y2="76" stroke="#5A647A" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+      </svg>
+    </div>
+
+    <p>A realidade infeliz é que você precisa quebrar o ciclo entre os passos <strong>6 e 7</strong> — mas esse processo começa ainda na infância. Você nasce com o objetivo da sobrevivência e depende dos seus pais para aprender a sobreviver. Como o ensino costuma funcionar por recompensa e punição, você aprende a se conformar. Você só começa a pensar por si mesmo quando enxerga através disso.</p>
+    <p>E o ponto mais profundo é: depois de suprir a sobrevivência física, você passa a sobreviver no nível <strong>conceitual e ideológico</strong>. Quando seu corpo se sente ameaçado, você entra em modo de luta ou fuga. Quando sua <em>identidade</em> se sente ameaçada, acontece exatamente a mesma coisa.</p>
+    <p>Se você está fortemente identificado com uma ideologia política, uma bolha religiosa, ou se vê inconscientemente como “o advogado”, “o gamer” ou alguém que jamais tomaria as atitudes de uma vida melhor, qualquer desafio a essa identidade provoca estresse real — e você dobra a aposta para proteger a própria segurança psicológica.</p>
+  </section>
+
+  <!-- ==================== CAPÍTULO IV ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Ideia IV</span>
+      <h2 class="chapter-title">A vida que você quer está em um nível específico de mente</h2>
+    </div>
+
+    <p>A mente evolui por estágios previsíveis ao longo do tempo. Quando nascemos, somos esponjas de sobrevivência absorvendo crenças da cultura para nos sentirmos seguros. Se não tomarmos cuidado, a mente se cristaliza e dificulta viver uma vida significativa.</p>
+    <p>Isso já foi amplamente documentado em modelos como a Hierarquia de Maslow, os estágios de desenvolvimento do ego de Cook-Greuter, a Dinâmica da Espiral e a Teoria Integral. Aqui está o essencial (regra 80/20) dos <strong>9 estágios de desenvolvimento do ego</strong>:</p>
+
+    <div class="stages-list">
+      <div class="stage-row">
+        <div class="stage-num">1</div>
+        <div class="stage-name">Impulsivo</div>
+        <div>Sem separação entre impulso e ação; pensamento preto no branco. <em>Ex.: uma criança bate quando sente raiva porque sentimento e comportamento são a mesma coisa.</em></div>
+      </div>
+      <div class="stage-row">
+        <div class="stage-num">2</div>
+        <div class="stage-name">Autoprotetor</div>
+        <div>O mundo parece perigoso e você aprende a se defender. <em>Ex.: uma criança esconde boletins, mente sobre tarefas e descobre o que os adultos querem ouvir.</em></div>
+      </div>
+      <div class="stage-row">
+        <div class="stage-num">3</div>
+        <div class="stage-name">Conformista</div>
+        <div>Você é o seu grupo e as regras dele parecem a própria realidade. <em>Ex.: alguém incapaz de compreender por que alguém votaria diferente da sua família.</em></div>
+      </div>
+      <div class="stage-row highlight">
+        <div class="stage-num">4</div>
+        <div class="stage-name">Autoconsciente</div>
+        <div>Você percebe uma vida interior que não combina com o exterior. <em>Ex.: estar na igreja e notar que talvez não acredite no que todos acreditam, sem ainda saber o que fazer com isso.</em></div>
+      </div>
+      <div class="stage-row highlight">
+        <div class="stage-num">5</div>
+        <div class="stage-name">Consciencioso</div>
+        <div>Você constrói seu próprio sistema de princípios e se responsabiliza por ele. <em>Ex.: adotar uma filosofia pessoal defensável ou um plano de carreira com marcos claros.</em></div>
+      </div>
+      <div class="stage-row highlight">
+        <div class="stage-num">6</div>
+        <div class="stage-name">Individualista</div>
+        <div>Percebe que seus princípios foram moldados pelo contexto e passa a segurá-los com mais leveza. <em>Ex.: notar que suas metas ambiciosas eram, no fundo, busca pela aprovação do pai.</em></div>
+      </div>
+      <div class="stage-row highlight">
+        <div class="stage-num">7</div>
+        <div class="stage-name">Estrategista</div>
+        <div>Opera com sistemas tendo consciência do próprio papel dentro deles. <em>Ex.: liderar uma organização questionando ativamente seus próprios pontos cegos e vieses.</em></div>
+      </div>
+      <div class="stage-row highlight">
+        <div class="stage-num">8</div>
+        <div class="stage-name">Consciente de Construtos</div>
+        <div>Enxerga todos os modelos — inclusive a própria identidade — como ficções úteis. <em>Ex.: saber que o mapa não é o território e observar a si mesmo interpretando o papel de “fundador” com leveza.</em></div>
+      </div>
+      <div class="stage-row">
+        <div class="stage-num">9</div>
+        <div class="stage-name">Unitivo</div>
+        <div>A separação entre o “eu” e a vida se dissolve. <em>Ex.: trabalho, descanso e diversão parecem a mesma coisa; não há ninguém tentando “se tornar” algo, apenas presença.</em></div>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-label">Onde você está agora?</span>
+      <p style="margin:0;">A maioria dos leitores deste guia oscila entre os <strong>estágios 4 e 8</strong> (destacados acima). Quem está perto do 4 sente que nasceu para algo maior, mas ainda não consegue juntar todas as peças. A boa notícia é que não importa em qual estágio você esteja: avançar de qualquer nível segue sempre um padrão repetível.</p>
+    </div>
+  </section>
+
+  <!-- ==================== CAPÍTULO V ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Ideia V</span>
+      <h2 class="chapter-title">Inteligência é a capacidade de conseguir o que você quer da vida</h2>
+    </div>
+
+    <blockquote class="epigraph">
+      <p>“O único teste real de inteligência é se você consegue o que quer da vida.”</p>
+      <cite>— Naval Ravikant</cite>
+    </blockquote>
+
+    <figure class="editorial-figure">
+      <img src="assets/mind_compass.jpg" alt="Bússola cibernética guiando a mente pelo caos em direção à clareza" />
+      <figcaption>Cibernética (do grego kybernetikos): “a arte de direcionar” — corrigir a rota continuamente por meio de feedback.</figcaption>
+    </figure>
+
+    <p>Existe uma fórmula simples para o sucesso:</p>
+
+    <div class="formula-bar">
+      <div class="formula-pill">Agência<br/><small style="font-weight:400;opacity:0.8;">Capacidade de agir</small></div>
+      <div class="formula-op">+</div>
+      <div class="formula-pill">Oportunidade<br/><small style="font-weight:400;opacity:0.8;">Abundância digital</small></div>
+      <div class="formula-op">+</div>
+      <div class="formula-pill">Inteligência<br/><small style="font-weight:400;opacity:0.8;">Iterar com feedback</small></div>
+      <div class="formula-op">=</div>
+      <div class="formula-pill accent">Sucesso</div>
+    </div>
+
+    <p>Se você tem alta agência mas pouca oportunidade, agir não gera grandes frutos. Se tem oportunidade e agência mas baixa inteligência, nunca consegue extrair o potencial dessa oportunidade. Para entender inteligência nesse contexto, olhamos para a <strong>cibernética</strong> (<em>kybernetikos</em>, “ser bom em guiar”), também conhecida como “a arte de conseguir o que você quer”.</p>
+
+    <!-- SVG Cybernetic Loop -->
+    <div class="diagram-box">
+      <div class="diagram-title">O Ciclo de um Sistema Inteligente (Cibernética)</div>
+      <svg viewBox="0 0 680 90" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+        <defs>
+          <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#D48936" />
+          </marker>
+        </defs>
+        <rect x="6" y="16" width="112" height="52" rx="8" fill="#141824"/>
+        <text x="62" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#D48936">1. Objetivo</text>
+        <text x="62" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.2" fill="#F8F5EF">Definir direção</text>
+
+        <line x1="118" y1="42" x2="140" y2="42" stroke="#D48936" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+        <rect x="144" y="16" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="200" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#141824">2. Agir</text>
+        <text x="200" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.2" fill="#5A647A">Executar na direção</text>
+
+        <line x1="256" y1="42" x2="278" y2="42" stroke="#D48936" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+        <rect x="282" y="16" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="338" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#141824">3. Perceber</text>
+        <text x="338" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.2" fill="#5A647A">Medir onde está</text>
+
+        <line x1="394" y1="42" x2="416" y2="42" stroke="#D48936" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+        <rect x="420" y="16" width="112" height="52" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
+        <text x="476" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#141824">4. Comparar</text>
+        <text x="476" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.2" fill="#5A647A">Confrontar com meta</text>
+
+        <line x1="532" y1="42" x2="554" y2="42" stroke="#D48936" stroke-width="2" marker-end="url(#arrowGold)"/>
+
+        <rect x="558" y="16" width="116" height="52" rx="8" fill="#3F6E5A"/>
+        <text x="616" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">5. Iterar</text>
+        <text x="616" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.2" fill="#E6F2EC">Ajustar e persistir</text>
+      </svg>
+    </div>
+
+    <p>Um navio desviado pelo vento que corrige a rota até o destino. Um termostato que percebe a mudança de temperatura. Alta inteligência é a capacidade de <strong>iterar, persistir e enxergar o quadro geral</strong>. A marca da baixa inteligência é travar diante de obstáculos e desistir — não aprender com os erros.</p>
+    <p>Sua mente é o sistema operacional da realidade, e esse sistema é composto de objetivos. Para a maioria das pessoas, esses objetivos foram instalados por outros como linhas de código: <em>vá para a escola, arrume um emprego, ofenda-se, faça papel de vítima, aposente-se aos 65 anos</em>. Um caminho conhecido que não funciona.</p>
+
+    <p style="margin-bottom: 6px;"><strong>Para se tornar mais inteligente, você precisa:</strong></p>
+    <div class="check-grid">
+      <div class="check-item"><span class="check-dot"></span>Rejeitar o caminho conhecido</div>
+      <div class="check-item"><span class="check-dot"></span>Abraçar o caos e permitir o crescimento</div>
+      <div class="check-item"><span class="check-dot"></span>Mergulhar no desconhecido</div>
+      <div class="check-item"><span class="check-dot"></span>Estudar os princípios gerais da natureza</div>
+      <div class="check-item"><span class="check-dot"></span>Definir metas novas e mais altas</div>
+      <div class="check-item"><span class="check-dot"></span>Tornar-se um generalista profundo</div>
+    </div>
+  </section>
+
+  <!-- ==================== CAPÍTULO VI: PROTOCOLO DE 1 DIA ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Ideia VI • Protocolo Prático</span>
+      <h2 class="chapter-title">Como iniciar uma vida completamente nova (em 1 dia)</h2>
+    </div>
+
+    <p>Os melhores períodos da minha vida sempre vieram logo depois de eu ficar absolutamente farto da falta de progresso que estava fazendo. Como você escava a própria mente, enxerga seu condicionamento e alcança verdades que mudam sua trajetória? Por meio do ato simples — e muitas vezes doloroso — de <strong>fazer perguntas</strong>. Questionar é pensar, e pouquíssimas pessoas fazem isso.</p>
+    <p>Pessoas que conseguem virar a própria identidade costumam passar rapidamente por 3 fases após o acúmulo de tensão:</p>
+
+    <div class="phases-grid">
+      <div class="phase-card" style="border-top: 3px solid var(--terracotta);">
+        <span class="phase-tag" style="color: var(--terracotta);">Fase 01</span>
+        <h4>Dissonância</h4>
+        <p>Você sente que não pertence mais à sua vida atual e fica suficientemente farto da estagnação.</p>
+      </div>
+      <div class="phase-card" style="border-top: 3px solid var(--gold);">
+        <span class="phase-tag">Fase 02</span>
+        <h4>Incerteza</h4>
+        <p>Não sabe ainda o que vem a seguir — então experimenta caminhos novos em vez de fugir.</p>
+      </div>
+      <div class="phase-card" style="border-top: 3px solid var(--sage);">
+        <span class="phase-tag" style="color: var(--sage);">Fase 03</span>
+        <h4>Descoberta</h4>
+        <p>Descobre o que realmente quer construir e faz 6 anos de progresso em 6 meses.</p>
+      </div>
+    </div>
+
+    <p>Este protocolo foi estruturado para ser concluído em <strong>um único dia</strong>, usando <strong>papel, caneta e mente aberta</strong>. Não terceirize esta reflexão para uma IA — o objetivo é quebrar o limitador da sua própria mente.</p>
+
+    <!-- PARTE 1 -->
+    <div class="part-banner">
+      <span class="part-badge">PARTE 1 • MANHÃ</span>
+      <h3>Escavação Psicológica — Visão &amp; Antivisão</h3>
+    </div>
+
+    <p>Separe de 15 a 30 minutos logo pela manhã para criar uma nova lente de percepção. É como construir uma nova casca, deixar a antiga para trás e crescer dentro dela. No começo parecerá estranho — e isso é um ótimo sinal.</p>
+
+    <div class="q-group-title gold">Bloco A — Consciência da Dor Atual</div>
+
+    <div class="question-card">
+      <p class="q-text"><span class="q-num">01.</span>Qual é a insatisfação surda e persistente com a qual você aprendeu a conviver? Não o sofrimento profundo, mas aquilo que você aprendeu a tolerar. <em>(Se você não odeia, vai continuar tolerando.)</em></p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card">
+      <p class="q-text"><span class="q-num">02.</span>Do que você reclama repetidamente, mas nunca muda de fato? Escreva as <strong>três reclamações</strong> que você mais repetiu no último ano.</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card">
+      <p class="q-text"><span class="q-num">03.</span>Para cada reclamação: o que alguém que observasse apenas o seu <strong>comportamento</strong> (não as suas palavras) concluiria que você realmente quer?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card">
+      <p class="q-text"><span class="q-num">04.</span>Qual verdade sobre a sua vida atual seria insuportável admitir para alguém que você respeita profundamente?</p>
+      <div class="write-line"></div>
+    </div>
+
+    <div class="q-group-title terracotta">Bloco B — Construindo Sua Antivisão (A Vida que Você Recusa)</div>
+
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">05.</span>Se absolutamente nada mudar nos próximos <strong>cinco anos</strong>, descreva uma terça-feira comum. Onde você acorda? Como está seu corpo? Qual é o primeiro pensamento do dia? Quem está por perto? O que você faz entre 9h e 18h? Como se sente às 22h?</p>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">06.</span>Agora faça o mesmo para <strong>dez anos</strong>. O que você perdeu? Quais oportunidades se fecharam? Quem desistiu de você? O que as pessoas dizem sobre você quando você não está na sala?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">07.</span>Você está no fim da sua vida. Viveu a versão segura. Nunca quebrou o padrão. Qual foi o preço? O que você nunca se permitiu sentir, tentar ou se tornar?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">08.</span>Quem na sua vida já está vivendo o futuro que você acabou de descrever — 5, 10 ou 20 anos à frente na mesma trajetória? O que você sente ao pensar em se tornar essa pessoa?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">09.</span>De qual identidade você precisaria abrir mão para mudar de verdade? <em>(“Eu sou o tipo de pessoa que...”)</em> O que custaria socialmente deixar de ser essa pessoa?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">10.</span>Qual é o motivo mais constrangedor pelo qual você ainda não mudou? Aquele que faz você soar fraco, assustado ou preguiçoso em vez de “razoável”?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">11.</span>Se o seu comportamento atual é uma forma de autoproteção, o que exatamente você está protegendo? E quanto essa proteção está custando a você?</p>
+      <div class="write-line"></div>
+    </div>
+
+    <div class="q-group-title sage">Bloco C — Visão Mínima Viável (A Nova Direção)</div>
+
+    <p style="font-size: 9.3pt;">Agora direcione essa energia para o lado positivo. Sua visão é como um produto: começa pouco nítida, mas fica mais forte com o tempo e a experiência.</p>
+
+    <div class="question-card vision">
+      <p class="q-text"><span class="q-num">12.</span>Esqueça a praticidade por um minuto. Se você pudesse estalar os dedos e viver uma vida diferente em <strong>três anos</strong> — não o que parece “realista”, mas o que você realmente quer —, como seria uma terça-feira comum? Use o mesmo nível de detalhe da pergunta 5.</p>
+      <div class="write-line"></div>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card vision">
+      <p class="q-text"><span class="q-num">13.</span>No que você precisaria acreditar sobre si mesmo para que essa vida parecesse natural em vez de forçada? Escreva a declaração de identidade: <strong>“Eu sou o tipo de pessoa que...”</strong></p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card vision">
+      <p class="q-text"><span class="q-num">14.</span>Qual é <strong>uma coisa</strong> que você faria ainda esta semana se já fosse essa pessoa?</p>
+      <div class="write-line"></div>
+    </div>
+
+    <!-- PARTE 2 -->
+    <div class="part-banner" style="margin-top: 20px;">
+      <span class="part-badge">PARTE 2 • DURANTE O DIA</span>
+      <h3>Interrompendo o Piloto Automático — Quebrando Padrões Inconscientes</h3>
+    </div>
+
+    <p>Exercícios de escrita são legais, mas queremos mudança real — e isso não acontece sem interromper os padrões inconscientes ao longo do dia. <strong>Crie agora lembretes ou alarmes no seu celular</strong> com as perguntas abaixo já escritas no texto da notificação:</p>
+
+    <div class="alarm-grid">
+      <div class="alarm-card">
+        <span class="alarm-time">11:00</span>
+        <p class="alarm-q">O que estou evitando agora ao fazer o que estou fazendo?</p>
+      </div>
+      <div class="alarm-card">
+        <span class="alarm-time">13:30</span>
+        <p class="alarm-q">Se alguém tivesse filmado as últimas duas horas, o que concluiria que eu quero da vida?</p>
+      </div>
+      <div class="alarm-card">
+        <span class="alarm-time">15:15</span>
+        <p class="alarm-q">Estou me movendo na direção da vida que odeio ou da vida que quero?</p>
+      </div>
+      <div class="alarm-card">
+        <span class="alarm-time">17:00</span>
+        <p class="alarm-q">Qual é a coisa mais importante que estou fingindo não ser importante?</p>
+      </div>
+      <div class="alarm-card">
+        <span class="alarm-time">19:30</span>
+        <p class="alarm-q">O que fiz hoje por proteção de identidade em vez de desejo genuíno? <em>(Dica: quase tudo.)</em></p>
+      </div>
+      <div class="alarm-card">
+        <span class="alarm-time">21:00</span>
+        <p class="alarm-q">Em que momento me senti mais vivo hoje? Em que momento me senti mais morto?</p>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-label">Combustível extra (para deslocamentos, caminhadas ou pausas)</span>
+      <ul class="clean-list" style="margin-bottom:0; font-size: 9.2pt;">
+        <li>O que mudaria se eu parasse de precisar que as pessoas me vejam como <em>[a identidade da pergunta 9]</em>?</li>
+        <li>Onde na minha vida estou trocando vitalidade por segurança?</li>
+        <li>Qual é a menor versão da pessoa que quero me tornar que eu já posso ser amanhã?</li>
+      </ul>
+    </div>
+
+    <!-- PARTE 3 -->
+    <div class="part-banner" style="margin-top: 18px;">
+      <span class="part-badge">PARTE 3 • NOITE</span>
+      <h3>Sintetizando Insights — Entrando em uma Temporada de Progresso</h3>
+    </div>
+
+    <p>Se você seguiu o processo até aqui, dificilmente terminará o dia sem pelo menos um insight profundo capaz de alterar o rumo da sua vida. Agora vamos consolidar e transformar isso em ação imediata.</p>
+
+    <div class="question-card synth">
+      <p class="q-text"><span class="q-num">01.</span>Depois de hoje, o que parece mais verdadeiro sobre o motivo de você estar travado?</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card synth">
+      <p class="q-text"><span class="q-num">02.</span>Quem é o verdadeiro inimigo? Nomeie com clareza. Não circunstâncias. Não outras pessoas. O padrão interno ou a crença que está no comando.</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card anti">
+      <p class="q-text"><span class="q-num">03.</span>Escreva <strong>uma única frase</strong> que capture o que você se recusa a deixar sua vida se tornar. Esta é sua <strong>Antivisão comprimida</strong> — ela deve provocar algo em você ao ser lida.</p>
+      <div class="write-line"></div>
+    </div>
+    <div class="question-card vision">
+      <p class="q-text"><span class="q-num">04.</span>Escreva <strong>uma única frase</strong> que capture o que você está construindo, sabendo que ela vai evoluir. Esta é sua <strong>Visão MVP</strong>.</p>
+      <div class="write-line"></div>
+    </div>
+
+    <div class="q-group-title gold">Definindo Metas como Lentes de Ação</div>
+    <p style="font-size: 9.3pt;">Não encare metas como linhas de chegada rígidas — elas não existem. Encare-as como lentes que colocam você no estado mental certo. O prazer está no progresso.</p>
+
+    <div class="phases-grid">
+      <div class="phase-card">
+        <span class="phase-tag">Lente de 1 Ano</span>
+        <h4>Quebra do padrão</h4>
+        <p>O que precisaria ser verdade em 1 ano para você saber que quebrou o padrão antigo? <strong>Uma coisa concreta.</strong></p>
+      </div>
+      <div class="phase-card">
+        <span class="phase-tag">Lente de 1 Mês</span>
+        <h4>Ponte mensal</h4>
+        <p>O que precisaria ser verdade em 1 mês para que a lente de 1 ano continue possível?</p>
+      </div>
+      <div class="phase-card">
+        <span class="phase-tag">Lente Diária</span>
+        <h4>Blocos de amanhã</h4>
+        <p>Quais <strong>2 a 3 ações</strong> você pode agendar amanhã que a pessoa que você está se tornando simplesmente faria?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CAPÍTULO VII ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Ideia VII</span>
+      <h2 class="chapter-title">Transforme Sua Vida em um Videogame</h2>
+    </div>
+
+    <blockquote class="epigraph">
+      <p>“O estado ideal da experiência interior é aquele em que há ordem na consciência. Isso acontece quando a energia psíquica — ou atenção — é investida em objetivos realistas e quando as habilidades correspondem às oportunidades de ação. A busca por um objetivo traz ordem à consciência porque a pessoa concentra sua atenção na tarefa presente e esquece momentaneamente todo o resto.”</p>
+      <cite>— Mihaly Csikszentmihalyi</cite>
+    </blockquote>
+
+    <figure class="editorial-figure">
+      <img src="assets/life_game.jpg" alt="Mapa isométrico de jogo representando círculos concêntricos de foco e progresso" />
+      <figcaption>Engenharia reversa dos videogames: clareza, objetivos hierárquicos e estado de flow.</figcaption>
+    </figure>
+
+    <p>Você agora tem todos os componentes de uma boa vida. O passo final é organizar todos os seus insights em um plano coerente de <strong>6 componentes</strong> — porque, juntos, eles criam o seu próprio mundo e transformam a sua vida em um videogame.</p>
+    <p>Jogos são o maior exemplo de obsessão saudável, diversão e estado de <em>flow</em>. Quando fazemos a engenharia reversa dos elementos de um jogo, passamos a viver com mais prazer, menos distrações e muito mais resultados:</p>
+
+    <div class="game-grid">
+      <div class="game-card" style="border-left: 3.5px solid var(--sage);">
+        <span class="game-role" style="color: var(--sage);">Como você vence</span>
+        <h4>1. Visão</h4>
+        <p>A vida ideal que você acredita querer construir — e que pode aprimorar conforme avança, até o jogo evoluir.</p>
+      </div>
+      <div class="game-card" style="border-left: 3.5px solid var(--terracotta);">
+        <span class="game-role" style="color: var(--terracotta);">O que está em jogo</span>
+        <h4>2. Antivisão</h4>
+        <p>A ruína que você nunca mais aceita viver. O que acontece se você perder ou desistir.</p>
+      </div>
+      <div class="game-card" style="border-left: 3.5px solid var(--gold);">
+        <span class="game-role">A Missão Principal</span>
+        <h4>3. Meta de 1 Ano</h4>
+        <p>Como estará sua vida em 12 meses. Esta se torna a sua prioridade única.</p>
+      </div>
+      <div class="game-card" style="border-left: 3.5px solid var(--ink);">
+        <span class="game-role" style="color: var(--ink);">Luta contra o Chefão (Boss Fight)</span>
+        <h4>4. Projeto de 1 Mês</h4>
+        <p>O que aprender, qual habilidade adquirir e o que construir para ganhar XP e avançar rumo à meta anual.</p>
+      </div>
+      <div class="game-card" style="border-left: 3.5px solid #4A7C9B;">
+        <span class="game-role" style="color: #4A7C9B;">Missões Diárias (Quests)</span>
+        <h4>5. Alavancas Diárias</h4>
+        <p>As tarefas prioritárias que movem o ponteiro e desbloqueiam novas oportunidades todos os dias.</p>
+      </div>
+      <div class="game-card" style="border-left: 3.5px solid #7C5C8E;">
+        <span class="game-role" style="color: #7C5C8E;">As Regras do Jogo</span>
+        <h4>6. Restrições</h4>
+        <p>Aquilo que você não está disposto a sacrificar para construir sua visão — limitações que estimulam a criatividade.</p>
+      </div>
+    </div>
+
+    <div class="callout sage">
+      <span class="callout-label">O Campo de Força Concêntrico</span>
+      <p style="margin:0;">Todos esses 6 elementos atuam como um conjunto de <strong>círculos concêntricos</strong> — um campo de força que protege a sua mente contra distrações e objetos brilhantes. Quanto mais você joga esse jogo, mais forte essa força se torna — até que ela se torna quem você é, e você não gostaria que fosse de outro jeito.</p>
+    </div>
+
+    <div class="signature">— Dan Koe</div>
+  </section>
+
+  <!-- ==================== FOLHA FINAL: MAPA DO JOGO ==================== -->
+  <section class="section-break">
+    <div class="chapter-header">
+      <span class="chapter-num">Folha Prática de 1 Página</span>
+      <h2 class="chapter-title">Seu Mapa do Jogo — Síntese Final</h2>
+    </div>
+
+    <p style="font-size: 9.2pt; color: var(--muted); margin-bottom: 12px;">
+      Preencha esta página à noite, ao concluir o Protocolo de 1 Dia. Mantenha-a visível na sua mesa ou impressa ao lado do computador.
+    </p>
+
+    <div class="worksheet-box">
+      <div class="ws-field" style="border-left: 3.5px solid var(--terracotta);">
+        <div class="ws-field-head">
+          <span class="ws-field-title">1. Antivisão (O que recuso para minha vida)</span>
+          <span class="ws-field-tag" style="color: var(--terracotta);">O que está em jogo</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+
+      <div class="ws-field" style="border-left: 3.5px solid var(--sage);">
+        <div class="ws-field-head">
+          <span class="ws-field-title">2. Visão MVP (O que estou construindo)</span>
+          <span class="ws-field-tag" style="color: var(--sage);">Como eu venço</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+
+      <div class="ws-field" style="border-left: 3.5px solid var(--gold);">
+        <div class="ws-field-head">
+          <span class="ws-field-title">3. Meta de 1 Ano (Um marco concreto de quebra de padrão)</span>
+          <span class="ws-field-tag">Missão Principal</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+
+      <div class="ws-field" style="border-left: 3.5px solid var(--ink);">
+        <div class="ws-field-head">
+          <span class="ws-field-title">4. Projeto de 1 Mês (Habilidade ou entrega deste mês)</span>
+          <span class="ws-field-tag" style="color: var(--ink);">Boss Fight</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+
+      <div class="ws-field" style="border-left: 3.5px solid #4A7C9B;">
+        <div class="ws-field-head">
+          <span class="ws-field-title">5. Alavancas Diárias (2 a 3 blocos inegociáveis por dia)</span>
+          <span class="ws-field-tag" style="color: #4A7C9B;">Quests Diárias</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+
+      <div class="ws-field" style="border-left: 3.5px solid #7C5C8E; margin-bottom: 0;">
+        <div class="ws-field-head">
+          <span class="ws-field-title">6. Restrições (O que não aceito sacrificar no caminho)</span>
+          <span class="ws-field-tag" style="color: #7C5C8E;">Regras do Jogo</span>
+        </div>
+        <div class="ws-lines"></div>
+        <div class="ws-lines"></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (() => {
+      const btn = document.getElementById('btn-theme');
+      const meta = document.querySelector('meta[name="theme-color"]');
+      const bar = document.getElementById('scroll-progress');
+      function apply(mode, save) {
+        const m = mode === 'dark' ? 'dark' : 'light';
+        document.documentElement.dataset.theme = m;
+        if (meta) meta.content = m === 'dark' ? '#141311' : '#f5f3ef';
+        btn.textContent = m === 'dark' ? 'Modo Claro' : 'Modo Escuro';
+        if (save) {
+          try { localStorage.setItem('guia-dan-koe-1-dia-theme', m); } catch {}
+        }
+      }
+      apply(document.documentElement.dataset.theme || 'light', false);
+      btn.addEventListener('click', () => {
+        apply(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true);
+      });
+      let raf = 0;
+      window.addEventListener('scroll', () => {
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const h = document.documentElement.scrollHeight - window.innerHeight;
+          const r = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+          bar.style.transform = 'scaleX(' + r + ')';
+        });
+      }, { passive: true });
+    })();
+  </script>
+</body>
+</html>
